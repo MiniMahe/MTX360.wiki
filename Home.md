@@ -1,12 +1,12 @@
-Proyecto programación 1DAW José David Cámara, Luis Valle y Mael Machuca.
+#Proyecto programación 1DAW José David Cámara, Luis Valle y Mael Machuca.
 
-Objetivo general del proyecto:
+## Objetivo general del proyecto
 
 Crear una aplicación web que muestre el instituto en trescientos sesenta grados por
 la cual puedas navegar en street view por cada clase y el patio.
 
-3 objetivos globales que se pretenden en la elaboración del
-proyecto:
+## Objetivos globales que se pretenden en la elaboración del
+proyecto
 
 1. Mapa 2d del instituto en el cual puedas elegir donde ir desde una vista
 aérea.
