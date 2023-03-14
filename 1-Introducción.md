@@ -1,3 +1,11 @@
+# Presentación y objetivos
+
+# Contexto
+
+# Planteamiento del problema
+
+# Estructura del documento
+
 ## Objetivo general del proyecto
 
 Crear una aplicación web que muestre el instituto en trescientos sesenta grados por
